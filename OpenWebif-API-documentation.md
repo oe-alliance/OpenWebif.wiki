@@ -140,12 +140,12 @@ Gives information about hardware, software and running service.
 <?xml version="1.0" encoding="UTF-8"?>
 <e2abouts>
     <e2about>
-        <e2oeversion>openvuplus 3.0</e2oeversion>
-        <e2enigmaversion>2016-07-28-vti-master (d75da0c)</e2enigmaversion>
-        <e2distroversion>VTi</e2distroversion>
-        <e2imageversion>9.0.3.</e2imageversion>
+        <e2oeversion>oe-alliance 5.2</e2oeversion>
+        <e2enigmaversion>2023-01-21</e2enigmaversion>
+        <e2distroversion>Openatv</e2distroversion>
+        <e2imageversion>7.2</e2imageversion>
         <e2driverdate>3.14.28-20160808.r0</e2driverdate>
-        <e2webifversion>OWIF 0.4.8</e2webifversion>
+        <e2webifversion>OWIF 2.0.3</e2webifversion>
         <e2fpversion>0</e2fpversion>
         <e2model>Solo4K</e2model>
         <e2lanmac>00:1d:ec:0a:be:ae</e2lanmac>
@@ -268,9 +268,9 @@ or as JSON object:
             }
         ],
         "uptime": "1:20",
-        "enigmaver": "2016-07-28-vti-master (d75da0c)",
+        "enigmaver": "2023-01-21",
         "driverdate": "3.14.28-20160808.r0",
-        "imagever": "9.0.3.",
+        "imagever": "7.2",
         "ifaces": [
             {
                 "gw": "192.168.0.1",
@@ -288,8 +288,8 @@ or as JSON object:
         "boxtype": "solo4k",
         "machinebuild": "solo4k",
         "kinopoisk": false,
-        "imagedistro": "VTi",
-        "oever": "openvuplus 3.0",
+        "imagedistro": "Openatv",
+        "oever": "oe-alliance 5.2",
         "hdd": [
             {
                 "model": "ATA(ST2000LM003 HN-M)",
@@ -309,7 +309,7 @@ or as JSON object:
         "chipset": "7376",
         "model": "Solo4K",
         "transcoding": true,
-        "webifver": "OWIF 0.4.8",
+        "webifver": "OWIF 2.0.3",
         "kernelver": "3.14.28"
     },
     "service": {
@@ -1360,12 +1360,12 @@ Device info - similar to `about`
 
 ```xml
 <e2deviceinfo>
-	<e2oeversion>openvuplus 3.0</e2oeversion>
-	<e2enigmaversion>2016-07-28-vti-master (d75da0c)</e2enigmaversion>
-	<e2distroversion>VTi</e2distroversion>
-	<e2imageversion>9.0.3.</e2imageversion>
+	<e2oeversion>oe-alliance 5.2</e2oeversion>
+	<e2enigmaversion>2023-01-21</e2enigmaversion>
+	<e2distroversion>Openatv</e2distroversion>
+	<e2imageversion>7.2</e2imageversion>
 	<e2driverdate>3.14.28-20160808.r0</e2driverdate>
-	<e2webifversion>OWIF 0.4.8</e2webifversion>
+	<e2webifversion>OWIF 2.0.3</e2webifversion>
 	<e2fpversion>0</e2fpversion>
 	<e2devicename>Solo4K</e2devicename>
 	<e2frontends>
@@ -1481,9 +1481,9 @@ Device info - similar to `about`
         }
     ],
     "uptime": "6:01",
-    "enigmaver": "2016-07-28-vti-master (d75da0c)",
+    "enigmaver": "2023-01-21",
     "driverdate": "3.14.28-20160808.r0",
-    "imagever": "9.0.3.",
+    "imagever": "7.2",
     "ifaces": [
         {
             "gw": "192.168.0.1",
@@ -1501,8 +1501,8 @@ Device info - similar to `about`
     "boxtype": "solo4k",
     "machinebuild": "solo4k",
     "kinopoisk": false,
-    "imagedistro": "VTi",
-    "oever": "openvuplus 3.0",
+    "imagedistro": "Openatv",
+    "oever": "oe-alliance 5.2",
     "hdd": [
         {
             "model": "ATA(ST2000LM003 HN-M)",
@@ -1522,7 +1522,7 @@ Device info - similar to `about`
     "chipset": "7376",
     "model": "Solo4K",
     "transcoding": true,
-    "webifver": "OWIF 0.4.8",
+    "webifver": "OWIF 2.0.3",
     "kernelver": "3.14.28"
 }
 ```
@@ -1544,6 +1544,7 @@ In XML context returns text: `My IP address is:`
 Parameters:
 * bRef - service reference for bouquet
 * time - (optional) begin time
+* endTime - (optional) end time, defined as minutes in the future (1440 = one day)
 
 ```xml
 <e2eventlist>
